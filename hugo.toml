@@ -40,7 +40,7 @@ buildFuture = true
 
   [params.social]
     discord = ""
-    telegram = ""
+    telegram = "https://t.me/+wY8y_HFsNq5iZDVl"
     github = "https://github.com/smu-dothack"
     instagram = "https://www.instagram.com/smu.hack/"
     linkedin = "https://www.linkedin.com/company/smuhack/"
