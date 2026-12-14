@@ -8,13 +8,13 @@ platforms:
     icon: "discord"
 
   - name: "Telegram"
-    url: ""
+    url: "https://t.me/+wY8y_HFsNq5iZDVl"
     icon: "telegram"
 
   - name: "Instagram"
-    url: ""
+    url: "https://www.instagram.com/smu.hack/"
     icon: "instagram"
 
   - name: "LinkedIn"
-    url: ""
+    url: "https://www.linkedin.com/company/smuhack/"
     icon: "linkedin"
