@@ -15,7 +15,7 @@ start_time: "6:30 PM"
 end_time: "9:30 PM"
 all_day: false
 location: "AWS Office, IOI Central Boulevard Towers"
-poster: ""
+poster: "/images/events/posters/2026/serverless-workshop.png"
 signup_url: ""
 resources_url: ""
 tags: ["aws", "workshop", "networking"]

@@ -16,7 +16,7 @@ start_time: "7:00 PM"
 end_time: "9:00 PM"
 all_day: false
 location: "SCIS1 SR 3-1"
-poster: ""
+poster: "/images/events/posters/2026/hack-and-discover-search.jpeg"
 signup_url: ""
 resources_url: ""
 tags: ["workshop", "ai", "llm"]
