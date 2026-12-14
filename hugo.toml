@@ -36,11 +36,11 @@ buildFuture = true
   tagline = "Build. Break. Learn."
   joinFormURL = "https://t.me/+wY8y_HFsNq5iZDVl"
   githubOrg = "https://github.com/smu-dothack"
-  currentTeamYear = "ay2025_2026"
+  currentTeamYear = "ay2026_2027"
 
   [params.social]
     discord = ""
-    telegram = ""
+    telegram = "https://t.me/+wY8y_HFsNq5iZDVl"
     github = "https://github.com/smu-dothack"
     instagram = "https://www.instagram.com/smu.hack/"
     linkedin = "https://www.linkedin.com/company/smuhack/"

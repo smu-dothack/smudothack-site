@@ -1,0 +1,250 @@
+label: "AY2026-2027"
+departments:
+  - name: "Big 4"
+    order: 1
+    members:
+      - name: "Tan Jia Hao, Derrick"
+        bio: >
+          Is the President of SMU .Hack and a Year 1 Information Systems undergraduate.
+          He enjoys hiking, public speaking, and gaming in his free time.
+          He's also launching his own vlog soon, so stay tuned!
+          Connect with him on <a href="https://linkedin.com/in/derrick-tan-jia-hao" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Yew Kai"
+        bio: >
+          Is the Vice President of SMU .Hack and a Year 2 Information Systems undergraduate.
+          He enjoys learning new things in tech and expanding his horizons in software.
+          Connect with him on LinkedIn <a href="https://www.linkedin.com/in/yew-kai-leong/" target="_blank" class="text-accent hover:text-accent-hover">here</a>!
+      - name: "Chermaine Sim Chia Xuann"
+        bio: "Is the Honorary General Secretary of SMU .Hack and an Information Systems undergraduate."
+      - name: "Kaung Min Khant"
+        bio: "Is the Honorary Finance Secretary of SMU .Hack and a Computer Science undergraduate."
+
+  - name: "Tech & Google Dev Group"
+    order: 2
+    members:
+      - name: "Lim Jun Chen"
+        bio: >
+          Is the Tech & GDG Director and a Computer Science undergraduate.
+          He is a rare breed who loves C++ and dabbles in many fields of software.
+          He tries to balance wrangling systems and eating pastries, effectively handling both core dumps and weight loss.
+          When debugging gets tough, he takes a walk to reset and remember what grass looks like.
+          You can connect with him on <a href="https://linkedin.com/in/limjunchen/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Riley"
+        bio: >
+          Is the Tech & GDG Director and a Software Engineering undergraduate.
+          He enjoys building practical utilities and design-focused software, as well as exploring new tech.
+          Outside of coding, he likes photography, photo editing, drawing, and singing karaoke.
+          He is currently working on personal software projects.
+          You can connect with him on <a href="https://www.linkedin.com/in/ye-myat-thwin/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a> or check out his work on <a href="https://github.com/YeMyatThwin" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
+      - name: "Don"
+        bio: >
+          Is a Tech & GDG Executive and a Software Engineering undergraduate.
+          He enjoys learning new stuff about tech and doing hacks with kakis.
+      - name: "May Thu Thu Kyaw"
+        bio: >
+          Is a Tech & GDG Executive and a Software Engineering undergraduate.
+          Her tech interests lie in exploring AI models and building practical web applications, particularly productivity tools that make everyday tasks easier.
+          Outside of tech, she enjoys sketching, watching movies, and reading books.
+          Connect with her on <a href="https://www.linkedin.com/in/may-thu-thu-kyaw" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Shan He"
+        bio: >
+          Is a Tech & GDG Executive and a Computer Science undergraduate.
+          He likes to run, sleep, and build stupid side projects that nobody asked for.
+          Connect with him and find out more on <a href="https://www.linkedin.com/in/shan-he-chai" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a> and <a href="https://github.com/cshsean" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
+      - name: "Nguyen Hai Long"
+        bio: >
+          Is a Tech & GDG Executive and a Software Engineering undergraduate.
+          He eats Rust for breakfast, lunch, and dinner.
+          Connect with him on <a href="https://github.com/Longnhh37" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
+      - name: "Loh Ye Kai Joseph"
+        bio: "Is a Tech & GDG Executive and a Software Engineering undergraduate."
+      - name: "Zachary Chua"
+        bio: >
+          Is a Tech & GDG Executive and an Information Systems undergraduate.
+          He always tries to find more time to sleep and, in his limited free time, enjoys learning more about data, GIS,
+          and cloud technologies, and how they help achieve sustainability goals.
+          Beyond tech, he enjoys hiking and touching grass once in a while.
+          Find out more about his side quests on <a href="https://www.linkedin.com/in/zachdavidchua/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Zelene"
+        bio: >
+          Is a Tech & GDG Executive and a Computing and Law undergraduate.
+          She recently learnt she visibly lights up at the mention of mala. Please invite her for some!
+          Beyond mala, she enjoys collecting bits of knowledge, useful or otherwise, and sharing them with unsuspecting people.
+          No personal projects (yet), but she does have a <a href="https://www.linkedin.com/in/zelene-tiu-91438125a/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+          
+  - name: "Training"
+    order: 3
+    members:
+      - name: "Chung Yi Kai, Coen"
+        bio: "Is the Training Director and a Software Engineering undergraduate."
+      - name: "Leong Rui Sheng Max"
+        bio: >
+          Is a Training Executive and a Computer Science undergraduate.
+          He is a hardware enthusiast in his free time and enjoys building all sorts of things.
+          He likes to climb and do calisthenics to de-stress.
+          You can connect with him on <a href="https://www.linkedin.com/in/maxleongruisheng" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+          Check out his <a href="https://github.com/maxi-cmyk" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
+      - name: "Liora Livia Ng"
+        bio: "Is a Training Executive and a Software Engineering undergraduate."
+      - name: "Tan Yan Tat"
+        bio: >
+          Is a Training Executive and a Software Engineering undergraduate.
+          He likes to swim, cycle, and make games in his free time. Making fun products for others is his ultimate joy.
+          He has his collections available for others to see on <a href="https://www.linkedin.com/in/yan-tat-tan-7892a5218" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a> and <a href="https://github.com/yantattan" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
+      - name: "Caitlyn"
+        bio: >
+          Is a Training Executive and an Information Systems undergraduate.
+          She loves animals and being out in nature, which is ironic as she spends most of her time staring at code.
+          She's passionate about transforming data into insightful dashboards and building websites.
+      - name: "Joon"
+        bio: >
+          Is a Training Executive and a Software Engineering undergraduate.
+          He traded a frisbee for an épée, but apparently hasn't outgrown the habit of chasing things.
+          These days, he's busy chasing new experiences, embarking on side quests, and occasionally diving down the rabbit hole of a new project.
+          He's on <a href="https://www.linkedin.com/in/choo-joon-lim-b3a6273a4/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a> too!
+      - name: "Khant Nyar Thwin"
+        bio: >
+          Is a Training Executive and a Computer Science undergraduate.
+          With a background in EEE, he now explores software, cybersecurity, and data analysis.
+          He enjoys making sense of numbers, though statistics keeps him humble.
+          He also loves travelling, even if his wishlist grows faster than his passport fills.
+          Connect with him on <a href="https://www.linkedin.com/in/khant-nyar-thwin" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+
+  - name: "Cloud"
+    order: 4
+    members:
+      - name: "Wai Zin Lin"
+        bio: >
+          Is the leader of the SMU AWS Student Builder Group and a Computer Science undergraduate.
+          He enjoys building resilient backend systems.
+          Connect with him on <a href="https://www.linkedin.com/in/wai-zin-lin" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a> or via email at <a href="mailto:waizinln3@gmail.com" class="text-accent hover:text-accent-hover">waizinln3@gmail.com</a>.
+      - name: "Brian Sng"
+        bio: >
+          Is a Cloud Executive and a Computer Science undergraduate.
+          He likes to build stuff and fish in his free time.
+      - name: "Yam Kar Lok"
+        bio: >
+          Is a Cloud Executive and a Computer Science undergraduate.
+          You'll probably find Kar Lok coding or reading tech books almost anywhere. He has too many side projects.
+          So if you're ever interested in some side projects or want to know what tech books to read,
+          you can find him on <a href="https://www.linkedin.com/in/yamkarlok" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>, <a href="https://github.com/kKar1503" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>, or <a href="https://t.me/kKar1503" target="_blank" class="text-accent hover:text-accent-hover">Telegram</a>.
+      - name: "Joshua Chee"
+        bio: >
+          Is a Cloud Executive and a Year 1 Computer Science undergraduate.
+          He enjoys both sports and playing the piano in his free time.
+          You can connect with him on <a href="https://www.linkedin.com/in/joshua-chee-83b411227" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Nathan Ng Tze Yao"
+        bio: "Is a Cloud Executive and a Computer Science undergraduate."
+      - name: "Seah Min-Yi"
+        bio: "Is a Cloud Executive and a Computer Science undergraduate."
+
+  - name: "Marketing"
+    order: 5
+    members:
+      - name: "Wei Xuan"
+        bio: >
+          Is the Marketing Director and an Information Systems undergraduate.
+          She enjoys travelling, drawing, and filmmaking! She's always down for some good food, spontaneous adventures, and meeting new people.
+          You can connect with her on <a href="https://www.linkedin.com/in/wei-xuan-yeo-429009372" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "May Sing"
+        bio: >
+          Is a Marketing Executive and an Information Systems undergraduate.
+          She has a background in Biomedical Engineering.
+          Curious about how technology can solve real-world problems, she enjoys turning messy data and repetitive processes into something more organised and efficient.
+          Outside the classroom, she is always exploring new tools, learning something new, and finding better ways to do things.
+      - name: "Nicholas Ng Hiap Siang"
+        bio: >
+          Is a Marketing Executive and a Computer Science undergraduate.
+          He likes outdoor activities and photography 👀, but most importantly, he loves FREE FOOD and a good fat nap 😴😴😴
+      - name: "Avelynn Lee"
+        bio: >
+          Is a Marketing Executive and a Business undergraduate.
+          With a passion for marketing and growing communities, she is organised, efficient, and loves to try new things.
+          What gets her going are Luckin's sea salt latte and a good cheesecake.
+          In her free time, you'll likely catch her dancing, gymming, or playing video games.
+          Think you'll get along? Connect and chat on <a href="https://www.linkedin.com/in/avelynnlee/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>!
+      - name: "Asher Heng"
+        bio: "Is a Marketing Executive and an Information Systems undergraduate."
+
+  - name: "Public Relations"
+    order: 6
+    members:
+      - name: "Dhava"
+        bio: >
+          Is the Public Relations Director and a Computer Science undergraduate.
+          She loves listening to crime podcasts and has one on every day.
+          She enjoys talking to people and building genuine connections, so don't hesitate to say hello.
+          You can find and connect with her on <a href="https://www.linkedin.com/in/dhavasre-senthilkumar-304a00272/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Keith"
+        bio: >
+          Is a Public Relations Executive and an Information Systems undergraduate.
+          He likes F1 and supports Lewis Hamilton! Other hobbies include watches and occasional photography.
+      - name: "Finna Ng Xing Hui"
+        bio: >
+          Is a Public Relations Executive and a Business undergraduate.
+          She likes climbing mountains, playing touch rugby, and doing Pilates in her free time.
+          She cooks a mean steak and loves six hands!
+          Connect with her on <a href="https://sg.linkedin.com/in/finnangxh" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Ryan Lim Shuen Kai"
+        bio: >
+          Is a Public Relations Executive and an Information Systems undergraduate.
+          He is a jack of all trades, master of one?
+          Things that he can do and likes to do, but is not good at, include solving Rubik's cubes, cardistry,
+          playing pool, bowling, gymming, and table tennis, though the only thing he is (decent) at is table tennis (unfortunately :( ).
+      - name: "Goh Wei Jie Benedict"
+        bio: >
+          Is a Public Relations Executive and a Computer Science undergraduate.
+          He likes doing CTFs!
+      - name: "Ong Zheng Xiang"
+        bio: >
+          Is a Public Relations Executive and an Information Systems undergraduate.
+          He is learning calisthenics and enjoys talking to people.
+          He is also passionate about technology as well as understanding commercial strategies.
+
+  - name: "Professional Development"
+    order: 7
+    members:
+      - name: "Dylan Lim"
+        bio: >
+          Is the Professional Development Director and a Computer Science undergraduate.
+          He loves cats, and his favourite breed is the British Longhair.
+          He also enjoys visiting museums around the world and gaming in his free time.
+          You can connect with him via <a href="https://www.linkedin.com/in/dylan-lim-332aaa24a/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Utdom Saw Ray Minh"
+        bio: >
+          Is a Professional Development Executive and a Computer Science undergraduate.
+          He likes to play volleyball, climb mountains, and travel to weird places.
+          You can connect with him on <a href="https://www.linkedin.com/in/utdom-saw/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Lily"
+        bio: >
+          Is a Professional Development Executive and a Computer Science undergraduate.
+          She loves building tech solutions, strumming her guitar, and listening to good music.
+          In her downtime, she dabbles in a bit of beginner tarot reading purely for fun.
+          Connect with her on <a href="https://www.linkedin.com/in/myatnoethu" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Maegan Khoo Ann"
+        bio: >
+          Is a Professional Development Executive and an Information Systems undergraduate.
+          She loves to explore new places and make new friends! You can connect with her on <a href="https://www.linkedin.com/in/maegan-khoo-2886023b5" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Muhammad Farhaan"
+        bio: >
+          Is a Professional Development Executive and an Information Systems undergraduate.
+          He enjoys playing football, learning new things, and exploring the ever-changing world of technology.
+          He is always curious about how things work and enjoys picking up new skills along the way.
+      - name: "Adzkiya Azka"
+        bio: >
+          Is a Professional Development Executive and a Computer Science undergraduate.
+          She enjoys reading and trying something new in her free time. She's also very open to making new friends and connections.
+          Come and connect with her on <a href="https://www.linkedin.com/in/baiq-malika-adzkiya-azka-a29243415/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Yong Xuan Wei Johan"
+        bio: >
+          Is a Professional Development Executive and an Information Systems undergraduate.
+          He enjoys the space where AI meets business.
+          He's automated tax workflows as an intern at EY and codes mostly in Python, C#, and JavaScript.
+          Outside class, he's building his own projects and hopes to become an AI Solutions Architect one day.
+          Connect with him on <a href="https://www.linkedin.com/in/johan-yong-5a0732316" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
+      - name: "Sankar"
+        bio: >
+          Is a Professional Development Executive and an Information Systems undergraduate.
+          Outgoing and adventurous, Sankar loves exploring the world, diving deep into the latest tech, and seeking out new challenges.
+          He is also eagerly counting down the days until GTA VI comes out.
+          You can connect with him on <a href="https://linkedin.com/in/jayakumar-jayakavisankar/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
