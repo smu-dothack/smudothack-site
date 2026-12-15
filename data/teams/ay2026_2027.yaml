@@ -85,7 +85,10 @@ departments:
           You can connect with him on <a href="https://www.linkedin.com/in/maxleongruisheng" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
           Check out his <a href="https://github.com/maxi-cmyk" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
       - name: "Liora Livia Ng"
-        bio: "Is a Training Executive and a Software Engineering undergraduate."
+        bio: >
+          Is a Training Executive and a Software Engineering undergraduate who spends her free time dabbling in different forms of art. 
+          Passionate about blending aesthetics with code, she loves bringing creative ideas to life through frontend development. 
+          Check out her details on <a href="https://www.linkedin.com/in/liora-livia-ng/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>!"
       - name: "Tan Yan Tat"
         bio: >
           Is a Training Executive and a Software Engineering undergraduate.
