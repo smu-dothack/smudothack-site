@@ -85,13 +85,16 @@ departments:
           You can connect with him on <a href="https://www.linkedin.com/in/maxleongruisheng" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
           Check out his <a href="https://github.com/maxi-cmyk" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
       - name: "Liora Livia Ng"
-        bio: "Is a Training Executive and a Software Engineering undergraduate."
+        bio: >
+          Is a Training Executive and a Software Engineering undergraduate who spends her free time dabbling in different forms of art. 
+          Passionate about blending aesthetics with code, she loves bringing creative ideas to life through frontend development. 
+          Check out her details on <a href="https://www.linkedin.com/in/liora-livia-ng/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>!"
       - name: "Tan Yan Tat"
         bio: >
           Is a Training Executive and a Software Engineering undergraduate.
           He likes to swim, cycle, and make games in his free time. Making fun products for others is his ultimate joy.
           He has his collections available for others to see on <a href="https://www.linkedin.com/in/yan-tat-tan-7892a5218" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a> and <a href="https://github.com/yantattan" target="_blank" class="text-accent hover:text-accent-hover">GitHub</a>.
-      - name: "Caitlyn"
+      - name: "Caitlyn Ching You Jun"
         bio: >
           Is a Training Executive and an Information Systems undergraduate.
           She loves animals and being out in nature, which is ironic as she spends most of her time staring at code.
@@ -217,7 +220,7 @@ departments:
           You can connect with him on <a href="https://www.linkedin.com/in/utdom-saw/" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
       - name: "Lily"
         bio: >
-          Is a Professional Development Executive and a Computer Science undergraduate.
+          Is a Professional Development Executive and an Information Systems undergraduate.
           She loves building tech solutions, strumming her guitar, and listening to good music.
           In her downtime, she dabbles in a bit of beginner tarot reading purely for fun.
           Connect with her on <a href="https://www.linkedin.com/in/myatnoethu" target="_blank" class="text-accent hover:text-accent-hover">LinkedIn</a>.
